@@ -20,7 +20,7 @@ uv sync                          # instala las versiones exactas de uv.lock
 uv run scripts/download.py       # 1. descarga y comprueba el SHA-256 (~1 min)
 uv run scripts/prepare.py        # 2. crea data/sentiment140.duckdb y las tablas de rasgos (~10 s)
 uv run scripts/run_queries.py    # 3. ejecuta queries/ en solo lectura y guarda results/*.csv (~10 s)
-uv run scripts/verify.py         # 4. 72 comprobaciones independientes -> results/verificacion.csv (~1 min)
+uv run scripts/verify.py         # 4. 73 comprobaciones independientes -> results/verificacion.csv (~1 min)
 uv run scripts/check_mcp.py      # 5. arranca el MCP y comprueba que lee y NO escribe
 ```
 
@@ -85,7 +85,7 @@ claude                           # en la raíz del repo; acepta el servidor "duc
 |---|---|---|
 | `01_resumen_dataset.sql`, `02_calidad.sql`, `02b_entidades_emoticonos.sql` | SQ1 calidad | `results/01…`, `02…`, `02b…` |
 | `03_rasgos.sql`, `03b_longitud.sql` | SQ2 rasgos | `results/03…`, `03b…` |
-| `04_palabras.sql`, `04b_palabras_resumen.sql` | SQ3 palabras | `results/04…`, `04b…` |
+| `04_palabras.sql`, `04b_palabras_resumen.sql`, `04c_palabras_un_tuit_por_usuario.sql` | SQ3 palabras | `results/04…`, `04b…`, `04c…` |
 | `05_fecha_etiqueta.sql`, `06_rasgos_por_dia.sql` | SQ4 fecha | `results/05…`, `06…` |
 | `07_test_manual.sql` | SQ5 test humano | `results/07…` |
 | `08_usuarios.sql`, `08b_top_usuarios.sql`, `08c_rasgos_un_tuit_por_usuario.sql` | SQ6 usuarios | `results/08…` |

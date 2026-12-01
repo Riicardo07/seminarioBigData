@@ -18,7 +18,8 @@ efecto de la recogida de datos.
    menciones, URLs, hashtags, exclamaciones, preguntas, palabras en mayúsculas, negaciones y letras alargadas?
    ¿Y en la longitud? → `queries/03_rasgos.sql`, `queries/03b_longitud.sql`
 3. **Palabras (SQ3).** ¿Qué palabras están más asociadas a cada etiqueta, contando tuits y no apariciones?
-   → `queries/04_palabras.sql`, `queries/04b_palabras_resumen.sql`
+   ¿Se mantienen si cada usuario aporta un solo tuit?
+   → `queries/04_palabras.sql`, `queries/04b_palabras_resumen.sql`, `queries/04c_palabras_un_tuit_por_usuario.sql`
 4. **Fecha como factor de confusión (SQ4).** ¿Depende la etiqueta de la fecha de recogida? Si es así, ¿se
    mantienen las diferencias de SQ2 al comparar solo tuits del mismo día?
    → `queries/05_fecha_etiqueta.sql`, `queries/06_rasgos_por_dia.sql`

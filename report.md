@@ -91,7 +91,14 @@ Fuente: `results/04_palabras.csv` y `results/04b_palabras_resumen.csv`. Se cuent
 (Lista completa de 25 + 25 en el CSV.) Hay tres grupos de palabras negativas: tristeza (*sad, depressed,
 upset*), salud (*throat, headache, sick, stomach, ache*) y planes que fallan (*cancelled, unfortunately*).
 Las positivas son sobre todo actos sociales (*thanks, congrats, welcome*) y convenciones de Twitter de 2009
-(*followfriday*, *ff*). No se ha investigado por qué *vip* sale tan positiva; puede ser spam repetido.
+(*followfriday*, *ff*).
+
+**Sensibilidad a los usuarios muy activos** (`results/04c_palabras_un_tuit_por_usuario.csv`; un tuit por usuario,
+n = 308 240 positivos y 345 373 negativos): las **50 de 50** palabras mantienen el signo y su IC 95 % sigue excluyendo
+el 0. Solo hay una excepción clara en el tamaño: *vip* pasa de 1 590 a 87 tuits positivos y su log OR baja de 2,33
+a 0,75 [0,39; 1,10]. Es decir, casi toda su asociación venía de unos pocos usuarios que la repetían, y no se
+interpreta como una palabra positiva en general. *ff* también baja, de 1,44 a 1,09. Las demás cambian poco: por
+ejemplo, *sad* pasa de −2,98 a −3,07 y *thanks*, de 1,82 a 1,80.
 
 ## 4. La fecha como factor de confusión (SQ4)
 
@@ -158,11 +165,11 @@ Fuentes: `results/08_usuarios.csv`, `results/08b_top_usuarios.csv`, `results/08c
 | Suma de junio (243 206) y 0 positivos desde el 17 de junio | las cifras del informe que no están en una sola celda | idem |
 | Reejecución de todas las consultas y comparación del SHA-256 de cada CSV | el análisis es repetible byte a byte | `results/manifest.csv` + `verificacion.csv` |
 | Revisión manual de 40 tuits × 8 rasgos (320 comprobaciones) | los rasgos significan lo que se lee | `results/09_revision_manual_notas.md` |
-| Estratificación por día y un tuit por usuario | ni la fecha ni los bots explican los efectos | SQ4 y SQ6 |
+| Estratificación por día y un tuit por usuario (rasgos y palabras) | ni la fecha ni los bots explican los efectos | SQ3, SQ4 y SQ6 |
 | Test etiquetado a mano | los efectos no son solo del etiquetado por emoticono | SQ5 |
 | Servidor MCP: consulta correcta y `CREATE TABLE` rechazado | el MCP está en solo lectura | `results/mcp_solo_lectura.csv` |
 
-Resultado: **72 de 72** comprobaciones automáticas correctas (`results/verificacion.csv`) y 320 de 320 en la
+Resultado: **73 de 73** comprobaciones automáticas correctas (`results/verificacion.csv`) y 320 de 320 en la
 revisión manual.
 
 ## Errores de la IA: cómo se detectaron y qué se cambió
