@@ -1,0 +1,25 @@
+indicador,valor,n
+test_etiqueta_0,177,498
+test_etiqueta_2,139,498
+test_etiqueta_4,182,498
+test_filas,498,498
+test_zona_horaria_UTC,498,498
+train_etiqueta_0,800000,1600000
+train_etiqueta_2,0,1600000
+train_etiqueta_4,800000,1600000
+train_fecha_max_negativo,2009-06-25 10:28:31,1600000
+train_fecha_max_positivo,2009-06-16 08:40:50,1600000
+train_fecha_min_negativo,2009-04-06 22:19:45,1600000
+train_fecha_min_positivo,2009-04-06 22:22:45,1600000
+train_fecha_no_parseable,0,1600000
+train_fila_max_negativa,799999,1600000
+train_fila_min_positiva,800000,1600000
+train_filas,1600000,1600000
+train_limpio_etiqueta_0,787966,1579247
+train_limpio_etiqueta_4,791281,1579247
+train_limpio_filas,1579247,1579247
+train_query_igual_NO_QUERY,1600000,1600000
+train_query_valores_distintos,1,1600000
+train_texto_vacio_o_nulo,0,1600000
+train_usuarios_distintos,659775,1600000
+train_zona_horaria_PDT,1600000,1600000

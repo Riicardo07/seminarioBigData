@@ -1,0 +1,6 @@
+rasgo,n,falsos_positivos_eliminados,nuevos_positivos,dif_pp_antes,dif_pp_ahora
+has_elongation,1579247,20068,0,0.05,-0.76
+has_exclam,1579247,63,0,10.54,10.54
+has_negation,1579247,25,3,-19.07,-19.07
+has_question,1579247,574,0,0.56,0.53
+has_upper_word,1579247,6078,0,1.17,1.05

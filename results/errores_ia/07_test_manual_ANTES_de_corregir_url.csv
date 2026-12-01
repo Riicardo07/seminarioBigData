@@ -1,0 +1,10 @@
+rasgo,test_n_pos,test_k_pos,test_n_neg,test_k_neg,test_dif_pp,test_ic_lo,test_ic_hi,train_dif_pp,mismo_signo,test_ic_excluye_cero
+has_mention,182,53,177,37,8.22,-0.76,17.0,17.14,True,False
+has_exclam,182,67,177,35,17.04,7.74,25.93,10.54,True,True
+has_url,182,39,177,19,10.69,3.08,18.22,3.13,True,True
+has_upper_word,182,42,177,36,2.74,-5.82,11.22,1.17,True,False
+has_hashtag,182,11,177,10,0.39,-4.77,5.53,0.67,True,False
+has_question,182,11,177,28,-9.78,-16.42,-3.34,0.56,False,True
+has_lost_char,182,0,177,0,0.0,-2.12,2.07,0.18,False,False
+has_elongation,182,16,177,15,0.32,-5.71,6.3,0.05,True,False
+has_negation,182,20,177,54,-19.52,-27.59,-11.23,-19.07,True,True

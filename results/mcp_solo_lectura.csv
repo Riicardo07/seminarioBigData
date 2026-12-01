@@ -1,0 +1,3 @@
+prueba,detalle,ok
+lectura_count_train,devuelve 1600000,True
+escritura_rechazada,"Error calling tool 'execute_query': {   ""success"": false,   ""error"": ""Invalid Input Error: Cannot execute statement of type \""CREATE\"" on database \""sentiment14",True

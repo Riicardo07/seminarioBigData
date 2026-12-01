@@ -1,0 +1,3 @@
+etiqueta,n,media_caracteres,mediana_caracteres,p25_p75_caracteres,media_palabras,mediana_palabras
+negativo,787966,73.34,69.0,"[43.0, 103.0]",13.68,13.0
+positivo,791281,72.4,68.0,"[43.0, 101.0]",12.81,12.0
