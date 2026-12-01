@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "duckdb": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--python", "3.12",
+        "mcp-server-motherduck@1.1.0",
+        "--db-path", "data/sentiment140.duckdb",
+        "--max-rows", "200"
+      ]
+    }
+  }
+}

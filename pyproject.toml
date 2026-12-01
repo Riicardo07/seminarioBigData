@@ -1,0 +1,18 @@
+[project]
+name = "seminario-bigdata-sentiment140"
+version = "1.0.0"
+description = "Análisis reproducible de stanfordnlp/sentiment140 con DuckDB y Claude Code"
+readme = "README.md"
+# Misma versión de Python que el seminario: uv la descarga si falta.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Fijada igual que el seminario: debe coincidir con la DuckDB de mcp-server-motherduck 1.1.0,
+    # o el servidor MCP no podrá abrir el fichero .duckdb.
+    "duckdb==1.5.6",
+    "pyarrow>=18",
+    "huggingface-hub>=0.34",
+    "mcp>=1.2",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,8 @@
+# Datos: no se suben, se descargan con scripts/download.py
+data/
+# Configuración MCP local (puede contener rutas propias); se sube solo .mcp.json.example
+.mcp.json
+.claude/settings.local.json
+.venv/
+__pycache__/
+*.pyc
